@@ -1,0 +1,1 @@
+Welcome to the Wesnoth-AI-Demos wiki!
