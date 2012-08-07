@@ -40,6 +40,11 @@ Grunt rush:
 - Healer
 - Retreat
 
+
+----------
+Dragon:
+ - Fix passive behavior as reported by Ravana
+
 ----------
 Other:
 - Micro AIs
