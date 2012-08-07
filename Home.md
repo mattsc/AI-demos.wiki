@@ -1,8 +1,8 @@
 Welcome to the Wesnoth-AI-Demos wiki!
+
 For now, here's simply mattsc's raw, unformatted and uncommented todo list:
 
 Grunt Rush Freelands:
-
   - refine the rush on right
   - village holding on left
   - attack_enemy_leader (<- test_code.cfg)
@@ -29,10 +29,6 @@ Grunt Rush Freelands:
   - Strategy based on tod
   - Also go for village in SE
 
-All:
-  - tabs; trailing spaces
-  - max_score
-
 ----------------
 
 Grunt rush:
@@ -44,10 +40,15 @@ Grunt rush:
 - Healer
 - Retreat
 
------ Other -----
-
+----------
+Other:
 - Micro AIs
   - Healer
   - Leader
   - Poisoner
   - Orderly retreat
+
+-------------
+All:
+  - tabs; trailing spaces
+  - max_score
