@@ -29,7 +29,6 @@ Grunt Rush Freelands:
   - Strategy based on tod
   - Also go for village in SE
 
-----------------
 
 Grunt rush:
 - Go thru Freelands
@@ -40,12 +39,9 @@ Grunt rush:
 - Healer
 - Retreat
 
-
-----------
 Dragon:
  - Fix passive behavior as reported by Ravana
 
-----------
 Other:
 - Micro AIs
   - Healer
@@ -53,7 +49,6 @@ Other:
   - Poisoner
   - Orderly retreat
 
--------------
 All:
   - tabs; trailing spaces
   - max_score
