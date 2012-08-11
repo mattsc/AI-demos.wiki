@@ -4,13 +4,18 @@ Our plan for teaching the AI to trap units:
 # Learn how to trap a unit first, using the simple method (an AI unit on either side)
 # Test that with some "toy cases"
 # Come up with criteria for when to use this trapping
+#* Don't use this trapping method if one of your units trying to trap is a lvl0 unit
 #* Avoid trapping if it is likely to result in the death of one of the trapping units
 #* Avoid trapping if it's a skirmisher
 
 == Learn to kill the trapped unit ==
+Trapping a unit is good, but not good enough. If the unit is trapped on a village, at least it can't go grab another village while you're holding it there, but it also has to die, the sooner the better. If you trap a unit, you need to send enough units to annihilate it quickly.
 
 == Call off the attack/rush when you have a trapped unit drawing off attackers ==
+If you have to draw off units from your attack in order to kill the trapped unit, you need to call off the attack, rather than making a half-assed attack. If you end up with kills at the end of the night, you've achieved part of your goal with a grunt rush anyway (the other goal is to get a village, b/c orcs love an income advantage, but take what you can get).
 
-== Learn to anticipate possible traps next turn ==
+== Learn to anticipate possible trapping opportunities next turn ==
+Once the AI understands trapping, I would consider leaving the center village open even in the face of a village stealer in range, so long as the AI will be able to trap the unit if it grabs the village. That way the AI has two options, continue with the full grunt rush if there is no village steal in the center, or call off the attack and accept a kill if the village stealer comes in to be trapped. You want to teach the AI to recognize whether it '''will''' be able to trap next turn if a village is stolen.
 
 == Advanced trapping ==
+There are other ways to trap a unit besides simply putting a unit on either side of them. For example, you can trap with three units in a roughly triangular formation, and you can use arrangements including lvl0 units, or impassable (or difficult) terrain. Teaching the AI all of these possibilities will take some work.
