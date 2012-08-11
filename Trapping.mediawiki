@@ -1,0 +1,16 @@
+Our plan for teaching the AI to trap units:
+
+== Basic trapping ==
+# Learn how to trap a unit first, using the simple method (an AI unit on either side)
+# Test that with some "toy cases"
+# Come up with criteria for when to use this trapping
+#* Avoid trapping if it is likely to result in the death of one of the trapping units
+#* Avoid trapping if it's a skirmisher
+
+== Learn to kill the trapped unit ==
+
+== Call off the attack/rush when you have a trapped unit drawing off attackers ==
+
+== Learn to anticipate possible traps next turn ==
+
+== Advanced trapping ==
