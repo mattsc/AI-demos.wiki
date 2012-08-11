@@ -21,6 +21,7 @@ Grunt Rush Freelands:
 * relative rating of rushes, villages, poison
 * supporter rating for poison: best hex might be the one poisoner is currently on
 * refine recruiting
+** Counter-recruit! Buy recruits that are a good response to the enemy's recruits.
 * undead
 * don't hardcode poisoner weapon number
 * fall_back from "orderly retreat"
