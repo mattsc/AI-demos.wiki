@@ -7,9 +7,9 @@ Our plan for teaching the AI to trap units:
 #* There is a TOD-dependent criterion for when the AI will try trapping
 #* Another CA (attack_leader_threat) might kick in before this one and look like trapping is not working correctly.  We'll deal with this later (by making attack_leader_threat attempt trapping also, if possible).  There is currently always a message displayed before a trapping attack, so that it is clear when Fred is trying to do this, and when it is doing something else.
 # Come up with criteria for when to use this trapping
-#* Don't use this trapping method if one of your units trying to trap is a lvl0 unit
-#* Avoid trapping if it is likely to result in the death of one of the trapping units
-#* Avoid trapping if it's a skirmisher
+#* <strike>Don't use this trapping method if one of your units trying to trap is a lvl0 unit</strike> Done
+#* <strike>Avoid trapping if it is likely to result in the death of one of the trapping units</strike> Done
+#* <strike>Avoid trapping if it's a skirmisher</strike> Done
 
 == Learn to kill the trapped unit ==
 Trapping a unit is good, but not good enough. If the unit is trapped on a village, at least it can't go grab another village while you're holding it there, but it also has to die, the sooner the better. If you trap a unit, you need to send enough units to annihilate it quickly.
