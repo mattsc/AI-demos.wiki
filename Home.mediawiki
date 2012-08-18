@@ -17,7 +17,6 @@ Grunt Rush Freelands:
 * exclude injured units from attacks
 * wolf pillaging on left safer
 * take over enemy keep
-* ZOC: leader, others
 * relative rating of rushes, villages, poison
 * supporter rating for poison: best hex might be the one poisoner is currently on
 * refine recruiting
@@ -40,9 +39,6 @@ Grunt rush:
 ** Take bits from Freelands
 * Healer
 * Retreat
-
-Dragon:
-* Fix passive behavior as reported by Ravana
 
 Other:
 * Micro AIs
