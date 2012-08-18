@@ -23,7 +23,7 @@ Grunt Rush Freelands:
 * refine recruiting
 ** Counter-recruit! Buy recruits that are a good response to the enemy's recruits.
 * undead
-* don't hardcode poisoner weapon number
+* <strike>don't hardcode poisoner weapon number</strike> Done
 * fall_back from "orderly retreat"
 * Try blocking enemies from villages
 * Retreat/reform during day, defensive lines
