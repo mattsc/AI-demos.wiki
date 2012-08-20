@@ -97,3 +97,8 @@ Freelands specific CA to execute the grunt rush in the eastern part of the map. 
 Freelands specific recruitment for orcs against non-undead
 * Generally, the eval score is 181,000, which means it gets done after all the other CA's, so that it can be adapted to the situation on the map at the end of the turn
 * If the leader is about to attack, the recruitment score is increased to 461,000, so that recruiting is done before the leader moves off the keep
+
+=== Standard RCA AI Candidate Actions (10,000 - 200,000) ===
+Almost all of the normal RCA AI CA's are active, but most of them won't have units to do anything with by the time they kick in.  Exceptions:
+* The normal recruitment CA is disabled (so that it does not recruit goblins when gold is down)
+* The combat CA is set so that it does not use the AI leader for attacks (using the 'attacks' aspect)
