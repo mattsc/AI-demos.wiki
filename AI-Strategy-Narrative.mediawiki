@@ -25,6 +25,12 @@ For the most part, the CA's are ordered by the maximum score they return and pos
 * The most injured unit retreats first
 * '''If no appropriate village is found, the injured units currently do not retreat at all'''
 
+=== Attack with High Chance to Kill (462,000) ===
+Attack enemy if:
+* CTK > 40% and AI unit's chance to die is 0%
+* or enemy is enemy leader and CTK > 0%
+* or enemy can be killed with a single hit (regardless of CTK)
+
 === Set Attack by Leader Flag (460,010) ===
 * This CA simply sets a flag if an attack by the AI's leader is imminent
 ** The flag is used by other CA's to change their eval score, for example to recruit first before the leader leaves the keep to attack
@@ -41,3 +47,4 @@ This CA deals with units that it considers potential threat to its leader.  Atta
 ## Rate by damage done and received, CTK, terrain, distance from leader etc.
 ## Each enemy gets at most attacked by 2 AI units (if a high CTK exists after that (other CA's will take over)
 ## At night, attack all enemies than can be reached, otherwise only very close enemies and those to which we can do more damage than AI unit is likely to receive
+## This part includes moving a unit aside that might be in the way
