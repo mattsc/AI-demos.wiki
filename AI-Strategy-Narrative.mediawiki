@@ -14,3 +14,6 @@ For the most part, the CA's are ordered by the maximum score they return and pos
 ** Preferentially move to (18,4); (19,4) only if (18,4) is not available
 ** This is a partial move, so the leader can move off the keep again during same turn
 
+=== Retreat Injured Units (470,000) ===
+* Units with <12 HP are counted as severely injured and an retreat is attempted
+** For that, poisoned units get a -8 extra hit in HP, and slowed units -4 HP
