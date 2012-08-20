@@ -64,3 +64,22 @@ This CA deals with units that it considers potential threat to its leader.  Atta
 === ZOC enemy (390,000) ===
 Trapping of enemy units in north-western part of the map (x = 1-15,16-20, y = 1-15,1-6).  Whether this is attempted is dependent on TOD and HP ratio in this part of the map.
 This is very similar to what attack_leader_threats does, the two will probably be merged eventually.
+
+=== Protect Center (352000) ===
+Freelands specific CA to protect the northern central part of the map
+* This is needed mostly for play against other AI's, that usually storm up the middle
+* Kicks in if enemy units can reach the northern central village
+
+=== Hold Left (351000) ===
+Freelands specific CA to protect the north-western part of the map.  Includes:
+* Send units pillaging toward south if there are no or few enemies in western part of map
+* Moving goblin to the far western village
+* Sending more units toward the west if enemy has more than 50% more HP in that part of the map
+
+=== Rush Right (350,000) ===
+Freelands specific CA to execute the grunt rush in the eastern part of the map.  This inlucdes moving toward the eastern part of the map, placing them on strong terrain to hold that part, and attacks on units in that area
+* Figures out down to which y coordinate the AI has an HP advantage over the enemy (this is TOD dependent)
+* Then attacks down to that y, puts units onto strong terrain down to that y, or moves them in that direction if we cannot get there
+* This CA considers attack combinations, not just individual attacks
+* The rating includes a large bonus for enemies on villages, which means that village is a high-priority target
+'''The rush currently doesn't work very well, needs to be reworked'''
