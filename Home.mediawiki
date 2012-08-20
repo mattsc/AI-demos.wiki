@@ -1,6 +1,10 @@
 Welcome to the Wesnoth-AI-Demos wiki!
 
-For now, here's simply mattsc's raw, unformatted and uncommented todo list:
+Here's a short description what the AI currently does: [[AI Strategy Narrative]]
+
+---------------
+
+Other than that, this page simply contains mattsc's raw, unformatted and uncommented todo list:
 
 Grunt Rush Freelands:
 * [[Trapping]]
