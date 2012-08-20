@@ -1,13 +1,13 @@
-This page is an explanation of the decision process employed by each candidate action (CA) for the Freelands Side 1 grunt rush AI.  A CA consists of an evaluation and an execution function.  For each move of each turn:
+This page is an explanation of the decision process employed by each candidate action (CA) for the '''Freelands Side 1 Grunt Rush AI'''.  A CA consists of an evaluation and an execution function.  For each move of each turn:
 * All CA's are evaluated and return a score
 ** Most CA's return a fixed score, but some of them have 2 or 3 possible scores
 * The CA with the highest positive score is executed
 * Repeat sequence until no CA returns a score greater than zero, which ends the AI's turn
 
-For the most part, the CA's are ordered by the maximum score they return and possible scores are given in () in the CA section heading
+For the most part, the CA's are ordered by the maximum score they return and possible scores are given in () in the CA section heading.  '''Some things that are blaringly obvious weaknesses are shown in on bold.'''  Please add to that if you find others, so that it is easy to identify areas that need work.
 
 === Hardcoded CA (500,000) ===
-* A few hard-coded recruits and moves during the first 3 turns
+* A few hard-coded recruits and moves during the first 3 turns (obviously, this is map and faction dependent)
 
 === Move Leader to Keep (480,000) ===
 * If the leader is not on the keep, it is unoccupied and he can get there in one move, move him to keep
@@ -16,4 +16,11 @@ For the most part, the CA's are ordered by the maximum score they return and pos
 
 === Retreat Injured Units (470,000) ===
 * Units with less than 12 HP are counted as severely injured and a retreat is attempted
-** For that, poisoned units get a -8 extra hit in HP, and slowed units -4 HP
+** Poisoned units get a -8 extra hit in HP, i.e. they are considered severely injured at less than 20 HP
+** Slowed units get a -4 extra hit in HP
+* Villages are considered appropriate for retreat if
+** They are unoccupied
+** The injured unit can get there in one move
+** Only 1 enemy unit can reach that village on the next turn
+* The most injured unit retreats first
+* '''If no appropriate village is found, the injured units currently do not retreat at all'''
