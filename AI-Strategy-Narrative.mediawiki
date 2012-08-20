@@ -50,4 +50,17 @@ This CA deals with units that it considers potential threat to its leader.  Atta
 ## At night, attack all enemies than can be reached, otherwise only very close enemies and those to which we can do more damage than AI unit is likely to receive
 ## This part includes moving a unit aside that might be in the way
 
-=== ZOC enemy ===
+=== Grab Villages (450,000, 360,000, 250,000) ===
+* Rate all villages that can be reached and are unoccupied by other units
+** This includes villages that a unit with MP>0 is currently on
+** Villages that can be reached by an enemy get a +10 bonus rating
+** Large bonus rating for unowned (1000) and enemy-owned (2000) villages
+** Minor rating points for HP of unit that can reach it etc.
+* Only villages with rating >10 are considered
+** That means only villages that can be reached by an enemy, or are not owned by AI
+* If rating > 1000 -> eval score is 450,000, otherwise 360,000 (or 250,000, in different version of AI)
+** This means village ''grabbing'' gets very high priority (higher than most other CA's), while village holding still has high priority, but not quite as high
+
+=== ZOC enemy (390,000) ===
+Trapping of enemy units in north-western part of the map (x = 1-15,16-20, y = 1-15,1-6).  Whether this is attempted is dependent on TOD and HP ratio in this part of the map.
+This is very similar to what attack_leader_threats does, the two will probably be merged eventually.
