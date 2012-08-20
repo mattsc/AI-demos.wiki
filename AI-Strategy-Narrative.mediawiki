@@ -65,12 +65,21 @@ This CA deals with units that it considers potential threat to its leader.  Atta
 Trapping of enemy units in north-western part of the map (x = 1-15,16-20, y = 1-15,1-6).  Whether this is attempted is dependent on TOD and HP ratio in this part of the map.
 This is very similar to what attack_leader_threats does, the two will probably be merged eventually.
 
-=== Protect Center (352000) ===
+=== Spread Poison (380,000) ===
+Check whether unit with poison attack special (oricsh assassins in our case) can attack other units.
+* Rating depends on HP of the enemy, the terrain that enemy or the assassin will be on, whether the unit can regenerate, etc.
+* Only attack enemies if
+** no other enemy can get to the assassin on the next move
+** or another AI unit can take up position next to both the assassin and the enemy
+*** This CA will also move that support unit (under all circumstances),
+*** but the support unit will only attack if it can do more damage than it will receive
+
+=== Protect Center (352,000) ===
 Freelands specific CA to protect the northern central part of the map
 * This is needed mostly for play against other AI's, that usually storm up the middle
 * Kicks in if enemy units can reach the northern central village
 
-=== Hold Left (351000) ===
+=== Hold Left (351,000) ===
 Freelands specific CA to protect the north-western part of the map.  Includes:
 * Send units pillaging toward south if there are no or few enemies in western part of map
 * Moving goblin to the far western village
