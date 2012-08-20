@@ -30,6 +30,7 @@ Attack enemy if:
 * CTK > 40% and AI unit's chance to die is 0%
 * or enemy is enemy leader and CTK > 0%
 * or enemy can be killed with a single hit (regardless of CTK)
+This includes moving a unit out of the way that might be blocking a hex from a better attacker
 
 === Set Attack by Leader Flag (460,010) ===
 * This CA simply sets a flag if an attack by the AI's leader is imminent
@@ -48,3 +49,5 @@ This CA deals with units that it considers potential threat to its leader.  Atta
 ## Each enemy gets at most attacked by 2 AI units (if a high CTK exists after that (other CA's will take over)
 ## At night, attack all enemies than can be reached, otherwise only very close enemies and those to which we can do more damage than AI unit is likely to receive
 ## This part includes moving a unit aside that might be in the way
+
+=== ZOC enemy ===
