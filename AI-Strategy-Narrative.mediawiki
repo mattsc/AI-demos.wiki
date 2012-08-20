@@ -1,0 +1,16 @@
+This page is an explanation of the decision process employed by each candidate action (CA) for the Freelands Side 1 grunt rush AI.  A CA consists of an evaluation and an execution function.  For each move of each turn:
+* All CA's are evaluated and return a score
+** Most CA's return a fixed score, but some of them have 2 or 3 possible scores
+* The CA with the highest positive score is executed
+* Repeat sequence until no CA returns a score greater than zero, which ends the AI's turn
+
+For the most part, the CA's are ordered by the maximum score they return and possible scores are given in () in the CA section heading
+
+=== Hardcoded CA (500,000) ===
+* A few hard-coded recruits and moves during the first 3 turns
+
+=== Move Leader to Keep (480,000) ===
+* If the leader is not on the keep, it is unoccupied and he can get there in one move, move him to keep
+** Preferentially move to (18,4); (19,4) only if (18,4) is not available
+** This is a partial move, so the leader can move off the keep again during same turn
+
