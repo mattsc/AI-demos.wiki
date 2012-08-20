@@ -92,3 +92,8 @@ Freelands specific CA to execute the grunt rush in the eastern part of the map. 
 * This CA considers attack combinations, not just individual attacks
 * The rating includes a large bonus for enemies on villages, which means that village is a high-priority target
 '''The rush currently doesn't work very well, needs to be reworked'''
+
+=== Recruitment (181,000, 461,000) ===
+Freelands specific recruitment for orcs against non-undead
+* Generally, the eval score is 181,000, which means it gets done after all the other CA's, so that it can be adapted to the situation on the map at the end of the turn
+* If the leader is about to attack, the recruitment score is increased to 461,000, so that recruiting is done before the leader moves off the keep
