@@ -107,3 +107,8 @@ Almost all of the normal RCA AI CA's are active, but most of them won't have uni
 * '''Move Leader to Keep (120,000)''': Active, but superseded by custom CA
 * '''Combat (120,000)''': Active. This one might kick in toward the end of the turn. For example, sometimes units are moved next to an enemy by a custom CA, but no attack is done. The combat CA might still decide to attack with this unit once everything else is done (or sometimes it does not). '''In the end, this should be disabled and all attack decisions should be made by the custom CA's''', but for now it's a convenient way of making sure no attacks are missed.
 ** Note that the combat CA is set so that it never uses the AI leader for attacks (done by setting the 'attacks' aspect accordingly)
+* '''Healing (80,000)''': Active, but superseded by custom retreat-to-villages CA
+* '''Villages (60,000)''': Active, but superseded by custom village grabbing CA
+* '''Retreat (40,000)''': Active, but superseded by custom retreat-to-villages CA
+* '''Move to Targets (20,000)''': Some units in the south-west might not be controlled by the custom CA's if they are out of reach villages and enemies.  These will then be moved by the MtT CA.  As with combat, '''this should be done by the custom CA's in the end''', but for now it's a convenient way to make sure that no units are forgotten in a dusty corner of the map somewhere.
+* '''Passive Leader Shares Keep (10,000)''': Active, but irrelevant here.
