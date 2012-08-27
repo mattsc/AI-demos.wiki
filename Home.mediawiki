@@ -12,7 +12,7 @@ Grunt Rush Freelands:
 * village holding on left
 * attack_enemy_leader (see test_code.cfg)
 * all_attacks:
-** <strike>move out of way</strike> Done?
+** <strike>move out of way</strike> Done
 ** XP
 ** level-up-attacks
 * retreat:
