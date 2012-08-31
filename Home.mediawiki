@@ -26,6 +26,7 @@ Grunt Rush Freelands:
 * Try blocking enemies from villages
 * Attack strategic targets; if you can do more damage than enemy
 * Also go for village in SE
+* Deal with petrified units
 
 
 Grunt rush:
