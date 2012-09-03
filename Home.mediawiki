@@ -42,6 +42,10 @@ Other:
 ** Healer
 ** Leader
 ** Poisoner
+** Protect unit/location
+** Annoying AI (grab targets and avoid fights as much as possible)
+** Hunter AI (e.g. wolves)
+** Bottleneck defense
 ** Orderly retreat
 
 All:
