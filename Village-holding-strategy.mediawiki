@@ -9,10 +9,10 @@ All possible village/village-taker combination are rated as follows:
 * +2 if village taker is the side leader, unless it is unsafe, in which case this combination is disregarded altogether.
 
 At this point, we have the following ratings:
-* < 10: villages that we own already and that are not threatened by an enemy
-** Don't do anything about that.
-* 10 <= rating < 1000: villages owned by us, but threatened by an enemy
+* Below 10: villages that we own already and that are not threatened by an enemy
+** Don't do anything about those
+* 10 to 1000: villages owned by us, but threatened by an enemy
 ** Only go to those is you have nothing else to do with the unit: CA return score: 300,000 
-* >= 1000: UO and EO villages, with a higher rating for those also threatened by an enemy
+* More than 1000: unowned and enemy-owned villages, with a higher rating for those also threatened by an enemy
 ** At night (dusk to second watch): do rush and attacks first: score 300,000
 ** During Day: grab those villages as highest priority, second only to retreating injured units: 465,000
