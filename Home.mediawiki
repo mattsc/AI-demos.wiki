@@ -8,7 +8,7 @@ Other than that, this page simply contains mattsc's raw, unformatted and uncomme
 
 Grunt Rush Freelands:
 * [[Trapping]]
-* village holding on left
+* [[Village Holding Strategy]]
 * attack_enemy_leader (see test_code.cfg)
 * all_attacks:
 ** XP
