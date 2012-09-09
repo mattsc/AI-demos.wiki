@@ -1,0 +1,6 @@
+It is possible to debug the Freelands grunt rush AI (Fred) by evaluating and/or executing individual CAs from the right-click menu.  This mode requires two steps for activation:
+
+# In file lua/eval_exec_CA.lua ...
+# Debug mode ...
+
+TBC
