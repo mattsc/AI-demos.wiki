@@ -4,12 +4,19 @@ It is possible to debug the Freelands grunt rush AI (Fred) by evaluating and/or 
 ** We can leave this set to 'true' for the time being, because of the next requirement:
 * Debug mode needs to be activated
 ** This is as a safeguard, we should never be able to get into this mode in normal gameplay
-** If we want CA debugging to be enabled from the beginning of the game, Wesnoth needs to be started with the -d option to activate debug mode
-** If we want CA debugging to be used on a savegame, it is sufficient to activate debug mode before loading the game by typing :debug
 
-=== CA debugging of a new game ===
+=== Setting up CA debugging of a new game ===
 
-This mode is mostly use
+This mode is mostly useful for setting up artificial situation in order to test the behavior of a CA under well defined circumstances.  To use this mode:
+
+* Put the game into debug mode, either by starting it from a terminal with the -d option, or by typing ':debug' while in a game
+** This needs to be done ''before'' the steps listed below
+* Go through the MP lobby and set up a game with Fred in control of Side 1 in the usual way
+* Any choices can be made for Side 2
+** Side 2 will be entirely disabled during the 6-turn activation cycle (see below)
+** After that, control of the side will be turned over to the user, so that units of that side can be manipulated both by being in control of the side or with debug commands
+* When starting the game, it will first go through a 6-turn activation cycle (see below)
+* The user takes control of Side 1 at the beginning of Turn 7 and can start the CA debugging process described below
 
 
 === Notes ===
