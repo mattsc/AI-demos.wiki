@@ -7,4 +7,15 @@ It is possible to debug the Freelands grunt rush AI (Fred) by evaluating and/or 
 ** If we want CA debugging to be enabled from the beginning of the game, Wesnoth needs to be started with the -d option to activate debug mode
 ** If we want CA debugging to be used on a savegame, it is sufficient to activate debug mode before loading the game by typing :debug
 
-TBC
+=== CA debugging of a new game ===
+
+This mode is mostly use
+
+
+=== Notes ===
+
+* Reason why the game advances through 6 turns when CA debugging is started:
+** CA executing requires the 'ai' table to be initialized.  This only happens when the AI takes control of a side for at least one turn.  Thus, the game needs to be advanced through at least one turn, with Fred's side in AI mode.
+** In order to get back to the same time of day, we advance the game through another 5 turns
+** To speed things up, all Side 1 units (except the leader) are taken off the map during those 6 turns
+** Gold, units and units stats are reset when side control is handed over to the user
