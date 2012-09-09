@@ -2,6 +2,8 @@ Welcome to the Wesnoth-AI-Demos wiki!
 
 Here's a short description what the AI currently does: [[AI Strategy Narrative]]
 
+[[CA Debugging]] description
+
 ---------------
 
 Other than that, this page simply contains mattsc's raw, unformatted and uncommented todo list:
