@@ -5,6 +5,8 @@ It is possible to debug the Freelands grunt rush AI (Fred) by evaluating and/or 
 * Debug mode needs to be activated
 ** This is as a safeguard, we should never be able to get into this mode in normal gameplay.  Nevertheless, we should make sure that 'debug_CA_mode=false' is set for any release version.
 
+'''Important: The CA debugging mechanism only works while the user is in control of Fred's side, that is, Side 1'''
+
 === Setting up CA debugging of a new game ===
 
 This mode is mostly useful for setting up artificial situation in order to test the behavior of a CA under well defined circumstances.  To use this mode:
@@ -24,6 +26,22 @@ This mode is mostly useful for setting up artificial situation in order to test 
 
 * Simply put Wesnoth into debug mode by one of the methods described above, and load the saved game
 * After loading, the game will go through its 6-turn activation cycle (see below for reasons) and place the user in control of Side 1, 6 turns after the original turn of the saved game, but otherwise in exactly the same situation
+
+=== Using CA debugging mode===
+
+In CA debugging mode, the user can manipulate Side 1 units with the usual debug commands or simply by moving them around.  In addition, there are several right-click menu options available:
+
+* Evaluate single CA: does just that, and displays the CA evaluation score in the chat window
+* Evaluate and executes single CA: evaluates a CA and executes it if the score is positive
+* Choose CA: choose the CA to be evaluated and/or executed from a menu
+** The choice remains active until it is changed again with the same menu option
+** Before this choice is made the first time, evaluation and execution defaults to the 'recruit_orcs' CA
+* Kill unit under cursor: this option is provided for convenience and is independent of the CA debugging mechanism
+
+There are two choices for modifying Side 2 units:
+* Use the debug command options as for Side 1
+* End the Side 1 turn and move them around, then end the Side 2 turn to get control back for Side 1 (Fred's side)
+** '''Important:''' CA debugging only works while the user is in control of Side 1
 
 === Notes ===
 
