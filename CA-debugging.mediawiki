@@ -33,6 +33,7 @@ In CA debugging mode, the user can manipulate Side 1 units with the usual debug 
 
 * Evaluate single CA: does just that, and displays the CA evaluation score in the chat window
 * Evaluate and executes single CA: evaluates a CA and executes it if the score is positive
+** Note that some CAs do only one move of the type the CA is responsible for per execution.  For example, 'recruit_orcs' recruits ''one'' unit or 'rush' does ''one'' attack of the grunt rush (although that can be an attack combination involving several AI units).  To see all moves for this CA, simply choose this menu option several times, until it returns a score of zero.
 * Choose CA: choose the CA to be evaluated and/or executed from a menu
 ** The choice remains active until it is changed again with the same menu option
 ** Before this choice is made the first time, evaluation and execution defaults to the 'recruit_orcs' CA
