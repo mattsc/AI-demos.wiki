@@ -44,7 +44,7 @@ Other:
 ** Healer
 ** Leader
 ** Poisoner
-** Protect unit/location
+** Protect unit/location (see Grnk_2 Lizards)
 ** Annoying AI (grab targets and avoid fights as much as possible)
 ** Hunter AI (e.g. wolves)
 ** Bottleneck defense
