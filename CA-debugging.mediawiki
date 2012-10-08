@@ -31,12 +31,22 @@ This mode is mostly useful for setting up artificial situation in order to test 
 In CA debugging mode, the user can manipulate Side 1 units with the usual debug commands or simply by moving them around.  In addition, there are several right-click menu options available:
 
 * Evaluate single CA: does just that, and displays the CA evaluation score in the chat window
-* Evaluate and executes single CA: evaluates a CA and executes it if the score is positive
-** Note that some CAs do only one move of the type the CA is responsible for per execution.  For example, 'recruit_orcs' recruits ''one'' unit or 'rush' does ''one'' attack of the grunt rush (although that can be an attack combination involving several AI units).  To see all moves for this CA, simply choose this menu option several times, until it returns a score of zero.
+* Evaluate and execute single CA: evaluates a CA and executes it if the score is positive
+** Note that some CAs do only one move of the type the CA is responsible for per execution.  For example, 'recruit_orcs' recruits ''one'' unit or 'zone_control' might only do ''one'' attack of the grunt rush (although that can be an attack combination involving several AI units).  To see all moves for this CA, simply choose this menu option several times, until it returns a score of zero.
 * Choose CA: choose the CA to be evaluated and/or executed from a menu
-** The choice remains active until it is changed again with the same menu option
+** The choice remains active until it is changed again with the same or another menu option
 ** Before this choice is made the first time, evaluation and execution defaults to the 'recruit_orcs' CA
+* Find highest scoring CA: goes through the evaluations of all CAs and displays which of them has the highest score
+** This CA is also selected for evaluation or execution.  It is not necessary to use "Choose CA" next in order to evaluate or execute it
+** Note that evaluation of all CAs can take a little bit of time, depending on the situation on the map
+* Play an enitre AI turn: should be self-explanatory
+** A message will be displayed before each CA execution, indicating which CA move is about to be done
+** In some situations, there might be units with moves/attacks left at the end of this.  In "real Fred AI" mode, these ''might'' still be moved by the RCA AI.  This cannot be simulated by the CA debugger.
 * Kill unit under cursor: this option is provided for convenience and is independent of the CA debugging mechanism
+* Reset or display 'self.data' table:
+** Temporary information needed by Fred is stored in the 'self.data' table.  Some of this information needs to persist during a turn.  This menu option either displays or resets the table to the beginning-of-turn state.  This can be useful depending on which type of move is supposed to be tested.
+** The table is automatically reset at the beginning of each turn and when "Play entire AI turn" is chosen.
+** Resetting and displaying the table are combined into one menu option because only 7 custom menu options can be set up.
 
 There are two choices for modifying Side 2 units:
 * Use the debug command options as for Side 1
