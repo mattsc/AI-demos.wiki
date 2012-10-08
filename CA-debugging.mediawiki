@@ -1,11 +1,10 @@
 It is possible to debug the Freelands grunt rush AI (Fred) by evaluating and/or executing individual CAs from the right-click menu.  This mode requires two steps for activation:
 
 * Variable 'debug_CA_mode' in function 'debug_CA' in file 'lua/eval_exec_CA.lua' needs to be set to 'true'
-** We can leave this set to 'true' for the time being, because of the next requirement:
 * Debug mode needs to be activated
 ** This is as a safeguard, we should never be able to get into this mode in normal gameplay.  Nevertheless, we should make sure that 'debug_CA_mode=false' is set for any release version.
 
-'''Important: The CA debugging mechanism only works while the user is in control of Fred's side, that is, Side 1'''
+'''Important: The CA debugging mechanism only works while the user is in control of Fred's side, that is, Side 1.'''  An error message is displayed otherwise.
 
 === Setting up CA debugging of a new game ===
 
@@ -15,17 +14,17 @@ This mode is mostly useful for setting up artificial situation in order to test 
 ** This needs to be done ''before'' the steps listed below
 * Go through the MP lobby and set up a game with Fred in control of Side 1 in the usual way
 * Any choices can be made for Side 2
-** Side 2 will be entirely disabled during the 6-turn activation cycle (see below)
-** After that, control of the side will be turned over to the user, so that units of that side can be manipulated both by being in control of the side or with debug commands
-* When starting the game, it will first go through a 6-turn activation cycle (see below)
-* The user takes control of Side 1 at the beginning of Turn 7 and can start the CA debugging process described below
+** Side 2 is disabled during the 1-turn activation cycle (see below)
+** After that, control of the side is turned over to the user, so that units of that side can be manipulated both by being in control of the side or with debug commands
+* When starting the game, it first needs to go through a 1-turn activation cycle (see below), after which the turn number is reset to 1.
+* The user then takes control of Side 1 and can start the CA debugging process described below
 
 === Setting up CA debugging of a saved game ===
 
-'''Important Note:''' This only works for games played with Fred in control of Side 1 that were started with a version of AI Demos that has CA debugging built in.
+'''Important Note:''' This only works for games played with Fred in control of Side 1 that were started with a version of AI Demos that has the current version of the CA debugger built in (v0.11.2 or later).
 
 * Simply put Wesnoth into debug mode by one of the methods described above, and load the saved game
-* After loading, the game will go through its 6-turn activation cycle (see below for reasons) and place the user in control of Side 1, 6 turns after the original turn of the saved game, but otherwise in exactly the same situation
+* After loading, the game will go through its 1-turn activation cycle (see below for reasons).  Afterward, the turn number will be reset to that of the saved game.
 
 === Using CA debugging mode===
 
@@ -46,8 +45,10 @@ There are two choices for modifying Side 2 units:
 
 === Notes ===
 
-* Reason why the game advances through 6 turns when CA debugging is started:
-** CA executing requires the 'ai' table to be initialized.  This only happens when the AI takes control of a side for at least one turn.  Thus, the game needs to be advanced through at least one turn, with Fred's side in AI mode.
-** In order to get back to the same time of day, we advance the game through another 5 turns
-** To speed things up, all Side 1 units (except the leader) are taken off the map during those 6 turns
-** Gold, units and units stats are reset when side control is handed over to the user
+Reason why the game has to advance through a turn when CA debugging is started:
+* CA executing requires the 'ai' table to be initialized.  This only happens when the AI takes control of a side for at least one turn.  Thus, the game needs to be advanced through a turn, with Fred's side in AI mode.
+
+During that turn, the following happens:
+* To speed things up, all units (except the leaders) are taken off the map during that turn
+* Gold, units and units stats are reset when side control is handed over to the user
+* The turn number is reset to that of the saved game
