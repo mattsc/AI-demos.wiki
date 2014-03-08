@@ -4,17 +4,23 @@
 ** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39759 Forum post]
 ** Status: confirmed on BfW 1.11.11, OS X 10.9.2
 * Full-screen mode does not fill the entire screen when set to maximum resolution
-** Might be related to [https://gna.org/bugs/?13639 this bug report], although the is no crash any more when setting the resolution to maximum when not in full-screen mode, it simply does not work
+** Might be related to [https://gna.org/bugs/?13639 bug #13639], although there is no crash any more when setting the resolution to maximum when not in full-screen mode, it simply does not work
 ** Status: confirmed on BfW 1.11.11, OS X 10.9.2
 * Track pad tap clicking often is not recognized
 ** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39788 Forum post]
 ** Status: confirmed on BfW 1.11.11, OS X 10.9.2
+* Cursor not mapping correctly on Retina display when in Windowed mode
+** [https://gna.org/bugs/?20332 Bug #20332]
 
-=== Other OS X specific issues (not SDL related) ===
-The whole Wesnoth compile package needs to be redone:
-* Upgrade pango.cairo
-* Upgrade gettext
-* Enable 64-bit compilation
+=== Other OS X specific issues, (probably) not SDL related ===
+* Wesnoth freezing on OS X
+** [https://gna.org/bugs/?18144 Bug #18144]
+** A work-around for this is implemented, but no fix for the underlying bug
+* The whole Wesnoth compile package needs to be redone:
+** Upgrade pango/cairo
+** Upgrade glib2
+** Enable 64-bit compilation
+** etc.etc.
 
 === Other issues that might or might not be OS X specific ===
 
