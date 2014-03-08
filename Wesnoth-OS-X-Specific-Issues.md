@@ -10,3 +10,5 @@ The whole Wesnoth compile package needs to be redone:
 * Enable 64-bit compilation
 
 ### Other issues that might or might not be OS X specific
+
+* jerky motion when fogged
