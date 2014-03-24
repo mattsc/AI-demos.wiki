@@ -25,7 +25,7 @@
 ** Enable 64-bit compilation
 ** etc.etc.
 
-=== Other issues that might or might not be OS X specific ===
+=== Other issues that might or might not be OS X specific and might or might not SDL related ===
 
 * Jerky motion when fogged
 ** See [https://www.dropbox.com/s/f5ik4egkkr28cx1/WN_jerky_movement.mov this screengrab movie]
