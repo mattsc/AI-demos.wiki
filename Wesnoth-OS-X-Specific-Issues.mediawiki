@@ -1,8 +1,9 @@
 === SDL related issues ===
 
 * Color cursors are extremely slow (to the point of Wesnoth being unusable) in windowed mode
-** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39759 Forum post]
-** Status: confirmed on BfW 1.11.7 (or so), OS X 10.9.2; disabled in the next version (TBC)
+** [https://gna.org/bugs/?18112 Bug 18112]
+** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39759 Forum post]; also in several places [http://forums.wesnoth.org/viewtopic.php?f=4&t=12139 here]
+** Status: confirmed with BfW 1.11.7, OS X 10.9.2; color cursor option disabled in 1.11.8 for OS X
 * Full-screen mode does not fill the entire screen when set to maximum resolution
 ** Might be related to [https://gna.org/bugs/?13639 bug #13639], although there is no crash any more when setting the resolution to maximum when not in full-screen mode, it simply does not work
 ** Status: confirmed on BfW 1.11.11, OS X 10.9.2
