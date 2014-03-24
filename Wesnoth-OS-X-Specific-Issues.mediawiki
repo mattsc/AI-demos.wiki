@@ -28,4 +28,8 @@
 === Other issues that might or might not be OS X specific ===
 
 * Jerky motion when fogged
+** See [https://www.dropbox.com/s/f5ik4egkkr28cx1/WN_jerky_movement.mov this screengrab movie]
+** This seems to have been introduced when the on-the-fly fog clearing was introduced, it only happens when fog is selected
+** If the motion were only stop-and-go from hex to hex, it wouldn't be so bad, but the jumping back and forth between hexes makes it extremely annoying
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2
 * Resizing Wesnoth while a message is being displayed sometimes crashes Wesnoth
