@@ -38,4 +38,5 @@
 ** This also affects at least Windows, but apparently not Linux
 ** Status: confirmed with BfW 1.11.12, OS X 10.9.2
 * Resizing Wesnoth while a message is being displayed sometimes crashes Wesnoth
-** I cannot reproduce this reliably, but I have had it happen
+** I have not been able to reproduce this with 1.11.12, but I know that it has happened with either 1.11.10 or 1.11.11
+** Potentially related bugs: [https://gna.org/bugs/?func=detailitem&item_id=19626 19626], [https://gna.org/bugs/?func=detailitem&item_id=19666 19666], [https://gna.org/bugs/?func=detailitem&item_id=17807 17807]
