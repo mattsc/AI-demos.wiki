@@ -17,7 +17,7 @@
 === Other OS X specific issues, (probably) not SDL related ===
 * Wesnoth freezing on OS X
 ** [https://gna.org/bugs/?18144 Bug #18144]
-** A work-around for this is implemented, but no fix for the underlying bug
+** A work-around for this was implemented in 1.9.10 by turning off openMP, but there was no fix for the underlying bug
 * The whole Wesnoth compile package needs to be redone:
 ** Upgrade pango/cairo
 ** Upgrade glib2
