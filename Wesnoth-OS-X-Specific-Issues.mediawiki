@@ -13,7 +13,7 @@
 * Cursor not mapping correctly on Retina display when in Windowed mode
 ** [https://gna.org/bugs/?20332 Bug #20332]
 ** Cannot confirm as I have no Retina display
-** However, the same problem happens when the maximum resolution is selected in the preferences and Wesnoth is then put into windowed mode.  The cursor then needs to be placed roughly the width of the title bar below any menu item (or whatever one wants to click) in order for it to be clickable.  Confirmed with BfW 1.11.12, OS X 10.9.2 
+** However, the same problem happens when the maximum resolution is selected in the preferences and Wesnoth is then put into windowed mode.  The cursor then needs to be placed roughly the width of the title bar below any menu item (or whatever one wants to click) in order for it to be clickable.  Confirmed with BfW 1.11.12, OS X 10.9.2
 
 === Other OS X specific issues, (probably) not SDL related ===
 * Wesnoth freezing on OS X
@@ -25,13 +25,17 @@
 ** Enable 64-bit compilation
 ** etc.etc.
 
-=== Other issues that might or might not be OS X specific and might or might not be SDL related ===
+=== Other issues that might or might not be OS X specific and/or might or might not be SDL related ===
 
 * Jerky motion when fogged
 ** See [https://www.dropbox.com/s/f5ik4egkkr28cx1/WN_jerky_movement.mov this screengrab movie]
 ** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39786&p=564605&hilit=jerky#p564605 Forum post] where this is mentioned as one issue
 ** This seems to have been introduced when the on-the-fly fog clearing was introduced, it only happens when fog is selected
 ** If the motion were only stop-and-go from hex to hex, it wouldn't be so bad, but the jumping back and forth between hexes makes it extremely annoying
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2
+* Consecutive line breaks not rendered as expected with Pango/Cairo (GUI2, etc.)
+** [https://gna.org/bugs/?21649 Bug 21649]
+** This also affects at least Windows, but apparently not Linux
 ** Status: confirmed with BfW 1.11.12, OS X 10.9.2
 * Resizing Wesnoth while a message is being displayed sometimes crashes Wesnoth
 ** I cannot reproduce this reliably, but I have had it happen
