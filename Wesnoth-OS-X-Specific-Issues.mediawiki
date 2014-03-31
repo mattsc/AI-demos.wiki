@@ -19,6 +19,9 @@
 * Wesnoth freezing on OS X
 ** [https://gna.org/bugs/?18144 Bug #18144]
 ** A work-around for this was implemented in 1.9.10 by turning off openMP, but there was no fix for the underlying bug
+* There are tons and tons of errors of the type shown below written to stderr
+** CG appears to refer to the OS X Core Graphics (see [http://www.gcdtech.com/blog/core-graphics-errors-when-calling-uiimage-resizableimagewithcapinsets/ this blog post]) and errors are not only shown for CGContextSaveGState, but they all start with CGContext and the rest of the error message is the same
+**<pre><Error>: CGContextSaveGState: invalid context 0x0. This is a serious error. This application, or a library it uses, is using an invalid context  and is thereby contributing to an overall degradation of system stability and reliability. This notice is a courtesy: please fix this problem. It will become a fatal error in an upcoming update.</pre>
 * The whole Wesnoth compile package needs to be redone:
 ** Upgrade pango/cairo
 ** Upgrade glib2
