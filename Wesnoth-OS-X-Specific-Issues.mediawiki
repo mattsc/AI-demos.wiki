@@ -12,7 +12,7 @@
 ** Status: confirmed with BfW 1.11.12, OS X 10.9.2
 * Cursor not mapping correctly on Retina display when in Windowed mode
 ** [https://gna.org/bugs/?20332 Bug #20332]
-** Cannot confirm as I have no Retina display
+** Cannot confirm as I have no Retina display.  Information from other user: I do have a retina screen now, but I haven't experienced the offset bug in windowed mode, only fullscreen.
 ** However, the same problem happens when the maximum resolution is selected in the preferences and Wesnoth is then put into windowed mode.  The cursor then needs to be placed roughly the width of the title bar below any menu item (or whatever one wants to click) in order for it to be clickable.  Confirmed with BfW 1.11.12, OS X 10.9.2
 
 === Other OS X specific issues, (probably) not SDL related ===
@@ -21,6 +21,7 @@
 ** A work-around for this was implemented in 1.9.10 by turning off openMP, but there was no fix for the underlying bug
 * There are tons and tons of errors of the type shown below written to stderr
 ** CG appears to refer to the OS X Core Graphics (see [http://www.gcdtech.com/blog/core-graphics-errors-when-calling-uiimage-resizableimagewithcapinsets/ this blog post]) and errors are not only shown for CGContextSaveGState, but they all start with CGContext and the rest of the error message is the same
+** An investigations some time ago seems to show that these might be associated with font rendering in pango or cairo.  If so, the next item (below) will likely fix this too.
 **<pre><Error>: CGContextSaveGState: invalid context 0x0. This is a serious error. This application, or a library it uses, is using an invalid context  and is thereby contributing to an overall degradation of system stability and reliability. This notice is a courtesy: please fix this problem. It will become a fatal error in an upcoming update.</pre>
 * The whole Wesnoth compile package needs to be redone:
 ** Upgrade pango/cairo
