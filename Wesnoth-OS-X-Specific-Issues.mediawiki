@@ -6,7 +6,7 @@
 ** Status: confirmed with BfW 1.11.7, OS X 10.9.2; color cursor option disabled for OS X in 1.11.8
 * Full-screen mode does not fill the entire screen when maximum screen resolution is selected in the preferences.  Also, map is zoomed in (and very bad quality)
 ** Might or might not be related to [https://gna.org/bugs/?13639 bug #13639], although there is no crash any more when setting the resolution to maximum when not in full-screen mode, it simply does not work
-** Status: confirmed with BfW 1.11.12, OS X 10.9.2
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2; still present after Xcode upgrade in 1.13.0-dev
 * Track pad tap clicking is frequently not recognized
 ** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39788 Forum post]
 ** Status: confirmed with BfW 1.11.12, OS X 10.9.2
