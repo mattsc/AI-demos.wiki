@@ -18,16 +18,18 @@
 === Other OS X specific issues, (probably) not SDL related ===
 * Wesnoth freezing on OS X
 ** [https://gna.org/bugs/?18144 Bug #18144]
-** A work-around for this was implemented in 1.9.10 by turning off openMP, but there was no fix for the underlying bug
+** A work-around for this was implemented in 1.9.10 by turning off openMP, but there was no fix for the underlying bug; however, this issue can be considered fixed with that
 * There are tons and tons of errors of the type shown below written to stderr
 ** CG appears to refer to the OS X Core Graphics (see [http://www.gcdtech.com/blog/core-graphics-errors-when-calling-uiimage-resizableimagewithcapinsets/ this blog post]) and errors are not only shown for CGContextSaveGState, but they all start with CGContext and the rest of the error message is the same
 ** An investigations some time ago showed that these might be associated with font rendering in pango or cairo.  If so, the next item (below) will likely fix this too.
 **<pre><Error>: CGContextSaveGState: invalid context 0x0. This is a serious error. This application, or a library it uses, is using an invalid context  and is thereby contributing to an overall degradation of system stability and reliability. This notice is a courtesy: please fix this problem. It will become a fatal error in an upcoming update.</pre>
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2; '''fixed after Xcode upgrade in 1.13.0-dev'''
 * The whole Wesnoth compile package needs to be redone:
 ** Upgrade pango/cairo
 ** Upgrade glib2
 ** Enable 64-bit compilation
 ** etc.etc.
+** '''Status: done in Xcode upgrade in 1.13.0-dev'''
 
 === Other issues that might or might not be OS X specific and/or might or might not be SDL related ===
 
@@ -37,11 +39,13 @@
 ** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39786&p=564605&hilit=jerky#p564605 Forum post] where this is mentioned as one issue
 ** This seems to have been introduced when the on-the-fly fog clearing was introduced, it only happens when the map is fogged for the side
 ** If the motion were only stop-and-go from hex to hex, it wouldn't be so bad, but the jumping back and forth between hexes makes it extremely annoying
-** Status: confirmed with BfW 1.11.12, OS X 10.9.2
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2; still present after Xcode upgrade in 1.13.0-dev
 * Consecutive line breaks not rendered as expected with Pango/Cairo (GUI2, etc.)
 ** [https://gna.org/bugs/?21649 Bug 21649]
 ** This also affects at least Windows, but apparently not Linux
-** Status: confirmed with BfW 1.11.12, OS X 10.9.2
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2; '''fixed after Xcode upgrade in 1.13.0-dev'''
 * Resizing Wesnoth while a message is being displayed sometimes crashes Wesnoth
-** I have not been able to reproduce this with 1.11.12, but I know that it has happened with either 1.11.10 or 1.11.11
+** I have not been able to reproduce this with 1.11.12 or 1.13.0-dev, but I know I have seen it with either 1.11.10 or 1.11.11
 ** Potentially related bugs: [https://gna.org/bugs/?func=detailitem&item_id=19626 19626], [https://gna.org/bugs/?func=detailitem&item_id=19666 19666], [https://gna.org/bugs/?func=detailitem&item_id=17807 17807]
+* Making a window smaller leaves terrain background in the side bar
+** Status: confirmed with BfW 1.11.12 and 1.13.0-dev, OS X 10.9.2
