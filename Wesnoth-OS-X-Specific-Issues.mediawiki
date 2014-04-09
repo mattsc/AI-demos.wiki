@@ -13,7 +13,7 @@
 * Cursor not mapping correctly on Retina display when in Windowed mode
 ** [https://gna.org/bugs/?20332 Bug #20332]
 ** Cannot confirm as I have no Retina display.  Information from other user: I do have a retina screen now, but I haven't experienced the offset bug in windowed mode, only fullscreen.
-** However, the same problem happens when the maximum resolution is selected in the preferences and Wesnoth is then put into windowed mode.  The cursor then needs to be placed roughly the width of the title bar below any menu item (or whatever one wants to click) in order for it to be clickable.  Confirmed with BfW 1.11.12, OS X 10.9.2
+** However, the same problem happens when the maximum resolution is selected in the preferences and Wesnoth is then put into windowed mode.  The cursor then needs to be placed roughly the width of the title bar below any menu item (or whatever one wants to click) in order for it to be clickable.  Confirmed with BfW 1.11.12, OS X 10.9.2; still present after Xcode upgrade in 1.13.0-dev
 
 === Other OS X specific issues, (probably) not SDL related ===
 * Wesnoth freezing on OS X
