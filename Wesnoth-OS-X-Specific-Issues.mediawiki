@@ -48,4 +48,4 @@
 ** I have not been able to reproduce this with 1.11.12 or 1.13.0-dev, but I know I have seen it with either 1.11.10 or 1.11.11
 ** Potentially related bugs: [https://gna.org/bugs/?func=detailitem&item_id=19626 19626], [https://gna.org/bugs/?func=detailitem&item_id=19666 19666], [https://gna.org/bugs/?func=detailitem&item_id=17807 17807]
 * Making a window smaller leaves terrain background in the side bar
-** Status: confirmed with BfW 1.11.12 and 1.13.0-dev, OS X 10.9.2
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2; still present after Xcode upgrade in 1.13.0-dev
