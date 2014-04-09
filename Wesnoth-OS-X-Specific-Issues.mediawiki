@@ -7,9 +7,9 @@
 * Full-screen mode does not fill the entire screen when maximum screen resolution is selected in the preferences.  Also, map is zoomed in (and very bad quality)
 ** Might or might not be related to [https://gna.org/bugs/?13639 bug #13639], although there is no crash any more when setting the resolution to maximum when not in full-screen mode, it simply does not work
 ** Status: confirmed with BfW 1.11.12, OS X 10.9.2; still present after Xcode upgrade in 1.13.0-dev
-* Track pad tap clicking is frequently not recognized
+* Track pad tap clicking is sometimes not recognized
 ** [http://forums.wesnoth.org/viewtopic.php?f=4&t=39788 Forum post]
-** Status: confirmed with BfW 1.11.12, OS X 10.9.2; still present after Xcode upgrade in 1.13.0-dev
+** Status: confirmed with BfW 1.11.12, OS X 10.9.2; still present after Xcode upgrade in 1.13.0-dev (although it is not as serious for me as indicated in that forum post; most tap clicks are recognized for me)
 * Cursor not mapping correctly on Retina display when in Windowed mode
 ** [https://gna.org/bugs/?20332 Bug #20332]
 ** Cannot confirm as I have no Retina display.  Information from other user: I do have a retina screen now, but I haven't experienced the offset bug in windowed mode, only fullscreen.
